@@ -1,0 +1,6 @@
+{
+  "name": "ORETM Call",
+  "description": "Fast, stylish Android dialer by ZIORDR Studio with T9 search, call themes, anti-spam shield, demo in-call UI, and 11 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
